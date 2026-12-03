@@ -9,7 +9,13 @@
     <a href="#日常所需觸手可及">功能一覽</a> &nbsp;·&nbsp;
     <a href="https://github.com/Metahumanz/Mac-Explorer/releases">更新紀錄</a>
   </p>
-  <p><sub>macOS 13 及以上 · Apple Silicon（M 系列）· 免費開源</sub></p>
+  <p>
+    <img src="https://img.shields.io/badge/platform-macOS%2013%2B-007ec6" alt="macOS 13+">
+    <img src="https://img.shields.io/badge/chip-Apple%20Silicon-0e7490" alt="Apple Silicon">
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-4c8a10" alt="AGPL-3.0 license"></a>
+    <a href="native/README.md"><img src="https://img.shields.io/badge/language-Swift-8641a5?logo=swift&amp;logoColor=white" alt="Swift"></a>
+    <a href="native/README.md"><img src="https://img.shields.io/badge/interface-AppKit-d05b23" alt="AppKit"></a>
+  </p>
 </div>
 
 <br>
@@ -21,6 +27,17 @@
 換到 Mac，有很多值得喜歡的新體驗，也有一些早已順手的習慣：沿著目錄樹找檔案，複製一段路徑直達目的地，在幾個資料夾之間剪下、貼上。Mac Explorer 希望把這些習慣延續下來，讓你把注意力留給手邊的事情。
 
 無論是整理一週的下載、挑選旅行照片，還是在多個專案之間切換，你都可以用熟悉的方式開始，再慢慢把檢視、工具列和快速鍵調整成自己的樣子。
+
+<table>
+  <tr>
+    <td align="center" width="112"><a href="https://llm.ching-jade.com/home"><img src="docs/images/qingyu-api-logo.png" width="72" alt="青玉 API"></a></td>
+    <td>
+      <strong>青玉 API</strong><br>
+      這是我們自己的 AI API 轉接站，主打便宜又能用得多，歡迎跟其他家比價。不管是寫程式、跑腳本，還是處理日常工作，想用就用，不用心疼。<br>
+      <a href="https://llm.ching-jade.com/home"><strong>用不用都可以先點進來看看價格～</strong></a>
+    </td>
+  </tr>
+</table>
 
 ## 下載與安裝
 
